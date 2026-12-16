@@ -4,6 +4,8 @@ import { Sample } from "./samples.model";
 import { InsertOneResult } from "mongodb";
 import sanitizeHtml from "sanitize-html";
 
+declare const process: { env: { MONGO_URL?: string } };
+
 // MongoDB database connectivity constants
 const URL: string = process.env.MONGO_URL || "mongodb://mongo:27017";
 
