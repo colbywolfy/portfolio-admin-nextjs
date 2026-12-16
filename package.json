@@ -1,0 +1,33 @@
+{
+  "name": "boilerplate-nextjs",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "production": "next build && next start",
+    "test": "cypress open"
+  },
+  "dependencies": {
+    "mongodb": "^6.20.0",
+    "next": "^16.3.5",
+    "next-auth": "^4.24.11",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "react-spinners": "^0.17.0",
+    "sanitize-html": "^2.16.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/sanitize-html": "^2.15.0",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "cypress": "^15.14.0"
+  }
+}
+
